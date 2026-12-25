@@ -8,6 +8,8 @@ header img { width: 40px; height: 40px; }
 header strong { font-size: 19px; }
 header nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; }
 a { color: var(--accent); }
+.logo { display: block; margin: 48px 0 0 -4px; }
+.logo + h1 { margin-top: 20px; }
 h1 { font-size: clamp(32px, 6vw, 50px); line-height: 1.12; letter-spacing: -0.02em; margin: 56px 0 16px; max-width: 17em; }
 h2 { font-size: 26px; letter-spacing: -0.01em; margin: 64px 0 12px; }
 .lead { font-size: 20px; color: var(--soft); max-width: 36em; margin: 0 0 24px; }
