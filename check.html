@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check your copy of NuvoFact</title>
+<meta name="description" content="Choose the file you downloaded before you open it. This page says if it is the one published here.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="img/icon.png" alt=""><strong>NuvoFact</strong><nav><a href="./">Home</a><a href="ro/check.html" hreflang="ro" lang="ro">Română</a></nav></header>
+<main>
+<h1>Check your copy</h1>
+<p class="lead">Choose the file you downloaded before you open it. This page says if it is the one published here.</p>
+<p class="state" id="none"><strong>NuvoFact has not published any installer yet.</strong> Any .exe or .dmg named NuvoFact that you find today is not ours. Do not open it.</p>
+<p><label>Choose the file: <input type="file" id="file" accept=".exe,.dmg"></label></p>
+<p class="state" id="result" role="status" hidden data-wait="Checking…" data-yes="This is the published file: " data-no="This is NOT a file published by NuvoFact. Do not open it. Delete it." data-err="The check did not work. That does not mean that the file is good. Try again."></p>
+<noscript><p>This page needs JavaScript to check the file.</p></noscript>
+<p class="small">The file stays on your computer. Your browser calculates its fingerprint (SHA-256) and compares it with the list on this website.</p>
+<h2>How to recognise a fake copy</h2>
+<ul>
+<li>The only official website is nuvofact.github.io. Type the address yourself.</li>
+<li>NuvoFact never asks you to paste commands into Terminal or PowerShell.</li>
+<li>We do not send the program by email, and we have no advertisements.</li>
+<li>We never ask for your password or for the secret phrase of a wallet.</li>
+</ul>
+<h2>What this page cannot do</h2>
+<p>It finds fake copies from other places. Someone who took over this website could change the list too. NuvoFact has no paid certificate from Apple or Microsoft, so your computer warns you about the genuine file as well.</p>
+<p>Have you found a suspicious copy? Write to <a href="mailto:nuvofact@proton.me">nuvofact@proton.me</a>.</p>
+</main>
+<footer><p>© 2026 NuvoFact</p></footer>
+<script src="check.js"></script>
+</body>
+</html>

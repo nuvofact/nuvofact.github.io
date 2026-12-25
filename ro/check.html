@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verificați copia NuvoFact</title>
+<meta name="description" content="Alegeți fișierul descărcat înainte să îl deschideți. Pagina spune dacă este cel publicat aici.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><img src="../img/icon.png" alt=""><strong>NuvoFact</strong><nav><a href="./">Acasă</a><a href="../check.html" hreflang="en" lang="en">English</a></nav></header>
+<main>
+<h1>Verificați copia dumneavoastră</h1>
+<p class="lead">Alegeți fișierul descărcat înainte să îl deschideți. Pagina spune dacă este cel publicat aici.</p>
+<p class="state" id="none"><strong>NuvoFact nu a publicat încă niciun program de instalare.</strong> Orice fișier .exe sau .dmg cu numele NuvoFact pe care îl găsiți acum nu este de la noi. Nu îl deschideți.</p>
+<p><label>Alegeți fișierul: <input type="file" id="file" accept=".exe,.dmg"></label></p>
+<p class="state" id="result" role="status" hidden data-wait="Se verifică…" data-yes="Este fișierul publicat: " data-no="NU este un fișier publicat de NuvoFact. Nu îl deschideți și ștergeți-l." data-err="Verificarea nu a reușit. Asta nu înseamnă că fișierul este bun. Încercați din nou."></p>
+<noscript><p>Pagina are nevoie de JavaScript ca să verifice fișierul.</p></noscript>
+<p class="small">Fișierul rămâne pe calculatorul dumneavoastră. Browserul îi calculează amprenta (SHA-256) și o compară cu lista de aici.</p>
+<h2>Cum recunoașteți o copie falsă</h2>
+<ul>
+<li>Singurul site oficial este nuvofact.github.io. Scrieți adresa dumneavoastră în browser.</li>
+<li>NuvoFact nu vă cere niciodată să copiați comenzi în Terminal sau PowerShell.</li>
+<li>Nu trimitem programul prin e-mail și nu avem reclame.</li>
+<li>Nu vă cerem niciodată parola sau fraza secretă a unui portofel.</li>
+</ul>
+<h2>Ce nu poate face această pagină</h2>
+<p>Pagina găsește copiile false din alte locuri. Dacă cineva ar prelua acest site, ar putea schimba și lista. NuvoFact nu are un certificat plătit de la Apple sau Microsoft, deci calculatorul vă va avertiza și pentru fișierul autentic.</p>
+<p>Ați găsit o copie suspectă? Scrieți la <a href="mailto:nuvofact@proton.me">nuvofact@proton.me</a>.</p>
+</main>
+<footer><p>© 2026 NuvoFact</p></footer>
+<script src="../check.js"></script>
+</body>
+</html>
